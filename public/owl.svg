@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <polygon points="50,12 22,22 14,46 14,68 30,86 50,92 70,86 86,68 86,46 78,22" />
+  <path d="M 30 38 L 30 56 L 40 64 L 50 56 L 60 64 L 70 56 L 70 38" />
+  <polygon points="36,40 44,40 40,50" />
+  <polygon points="56,40 64,40 60,50" />
+  <circle cx="40" cy="45" r="1.5" fill="currentColor" />
+  <circle cx="60" cy="45" r="1.5" fill="currentColor" />
+  <polygon points="50,52 47,57 50,62 53,57" fill="currentColor" stroke="none" />
+  <line x1="22" y1="22" x2="34" y2="34" />
+  <line x1="78" y1="22" x2="66" y2="34" />
+  <line x1="14" y1="46" x2="26" y2="46" />
+  <line x1="86" y1="46" x2="74" y2="46" />
+  <path d="M 30 70 L 50 80 L 70 70" />
+  <line x1="50" y1="80" x2="50" y2="92" />
+</svg>
